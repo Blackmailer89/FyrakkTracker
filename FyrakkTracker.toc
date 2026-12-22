@@ -1,0 +1,8 @@
+## Interface: 120107
+## Title: Fyrakk Tracker
+## Notes: Zeigt pro Charakter, ob Fyrakk diese ID schon tot ist. /fk
+## Version: 1.5
+## IconTexture: Interface\AddOns\FyrakkTracker\icon.tga
+## SavedVariables: FyrakkTrackerDB, FyrakkTrackerSettings
+
+FyrakkTracker.lua
